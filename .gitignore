@@ -1,0 +1,27 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Environment Variables (Secrets)
+.env
+
+# SQLite Database
+candidates.db
+*.db
+*.sqlite3
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Temporary/Scratch Files
+scratch/
+test-data/
+
+# OS specific files
+Thumbs.db
+db.ini
+desktop.ini
